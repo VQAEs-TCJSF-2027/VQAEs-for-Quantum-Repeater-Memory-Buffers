@@ -74,7 +74,11 @@ those states. The formula was locked before it was scored, but after the true ti
 The constants were fitted to the output of our machine learning method. That method, its code and the simulator are not
 included here.
 
+## Authors
+
+Vedant Daga and Arnav Chouhan
+
 ## License
 
-Free for non-commercial use with credit to Vedant Daga, under the
+Free for non-commercial use with credit to Vedant Daga and Arnav Chouhan, under the
 [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
